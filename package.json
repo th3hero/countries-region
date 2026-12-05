@@ -35,11 +35,11 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && npm run build:clean && npm run build:cjs && npm run build:esm && npm run build:types",
-    "build:clean": "node init && rimraf dist",
-    "build:cjs": "node init && tsc -p tsconfig.cjs.json",
-    "build:esm": "node init && tsc -p tsconfig.esm.json",
-    "build:types": "node init && tsc -p tsconfig.types.json",
+    "build": "npm run build:clean && npm run build:cjs && npm run build:esm && npm run build:types",
+    "build:clean": "rimraf dist",
+    "build:cjs": "tsc -p tsconfig.cjs.json",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "build:types": "tsc -p tsconfig.types.json",
     "test": "jest",
     "lint": "eslint src --ext .ts",
     "prepublishOnly": "npm run build"
